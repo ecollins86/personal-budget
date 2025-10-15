@@ -1,0 +1,22 @@
+{
+  "name": "personal-budget",
+  "version": "1.0.0",
+  "description": "Creating Personal Budget API",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ecollins86/personal-budget.git"
+  },
+  "author": "Eli Collins",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/ecollins86/personal-budget/issues"
+  },
+  "homepage": "https://github.com/ecollins86/personal-budget#readme",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
